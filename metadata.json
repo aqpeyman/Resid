@@ -1,0 +1,6 @@
+{
+  "name": "سامانه مدیریت و صدور رسید انبار",
+  "description": "سیستم جامع صدور فرم رسید انبار، مدیریت بانک کالا، پروژه‌ها، مشخصات حمل، بایگانی رسیدهای امضاشده و خروجی اکسل و پی‌دی‌اف",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

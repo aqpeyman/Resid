@@ -1,0 +1,342 @@
+{
+  "company": {
+    "name": "شرکت توسعه و تولید شیرهای صنعتی رستا گروه",
+    "economicCode": "411118954321",
+    "nationalId": "10102159777",
+    "phone": "021-88865031",
+    "address": "تهران، خیابان مطهری، خیابان شهید سلیمان خاطر، پلاک ۹۵ (کارخانه: شهرک صنعتی هشتگرد، فاز ۳، خیابان ۲۰، پلاک ۸)",
+    "warehouseName": "انبار مرکزی رستا گروه",
+    "storekeeperName": "مهندس رضا کریمی",
+    "logoUrl": "/src/assets/images/rasta_group_logo.png"
+  },
+  "items": [
+    {
+      "id": "item-1",
+      "partCode": "GV-DN100-PN40",
+      "partName": "شیر کشویی فلنج‌دار ۴ اینچ کلاس ۳۰۰",
+      "tagNumber": "TAG-VAL-1042",
+      "description": "بدنه فولادی A216 WCB با تریم استنلس استیل 316، تست هیدرواستاتیک شده",
+      "quantity": 14,
+      "unit": "دستگاه",
+      "boxNumber": "BOX-101",
+      "packingListNumber": "PL-2026-088",
+      "location": "ردیف A · قفسه 02",
+      "category": "تجهیزات پایپینگ",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-2",
+      "partCode": "EM-SIE-15KW",
+      "partName": "الکتروموتور سه فاز زیمنس ۱۵ کیلووات",
+      "tagNumber": "TAG-MTR-2091",
+      "description": "۱۴۵۰ دور بر دقیقه، فریم 160L، IP55، کلاس عایقی F",
+      "quantity": 6,
+      "unit": "دستگاه",
+      "boxNumber": "BOX-104",
+      "packingListNumber": "PL-2026-088",
+      "location": "ردیف B · پالت 05",
+      "category": "ماشین‌آلات دوار",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-3",
+      "partCode": "PT-ROS-3051",
+      "partName": "ترانسمیتر فشار هوشمند رزمونت 3051S",
+      "tagNumber": "TAG-INS-4410",
+      "description": "رنج 0 تا 40 بار، خروجی 4-20mA HART، ضد انفجار Ex ia",
+      "quantity": 22,
+      "unit": "عدد",
+      "boxNumber": "BOX-207",
+      "packingListNumber": "PL-2026-091",
+      "location": "قفسه ابزار دقیق · C1",
+      "category": "ابزار دقیق",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-4",
+      "partCode": "CBL-NYY-4X25",
+      "partName": "کابل قدرت زرهی NYY 4×25 میلی‌متر مربع",
+      "tagNumber": "TAG-ELC-7703",
+      "description": "قرقره ۵۰۰ متری استاندارد VDE با غلاف PVC مقاوم در برابر UV",
+      "quantity": 1200,
+      "unit": "متر",
+      "boxNumber": "DRUM-09",
+      "packingListNumber": "PL-2026-094",
+      "location": "محوطه باز · بخش قرقره",
+      "category": "برق و کابل",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-5",
+      "partCode": "BRG-SKF-6312",
+      "partName": "بلبرینگ شیار عمیق SKF 6312-2RS1",
+      "tagNumber": "TAG-MEC-3308",
+      "description": "دارای کاسه‌نمد دوطرفه لاستیکی، ساخت سوئد، پک اورجینال",
+      "quantity": 48,
+      "unit": "عدد",
+      "boxNumber": "BOX-019",
+      "packingListNumber": "PL-2026-091",
+      "location": "ردیف D · کشو 14",
+      "category": "قطعات مکانیکی",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-6",
+      "partCode": "JB-EX-ATEX8",
+      "partName": "جعبه تقسیم ضد انفجار آلومینیومی ۸ ترمیناله",
+      "tagNumber": "TAG-ELC-5520",
+      "description": "گواهی ATEX Zone 1/2، دارای ۲ گلند PG21 برنجی نیکل‌اندود",
+      "quantity": 30,
+      "unit": "عدد",
+      "boxNumber": "BOX-112",
+      "packingListNumber": "PL-2026-097",
+      "location": "ردیف C · قفسه 06",
+      "category": "تجهیزات برقی",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-7",
+      "partCode": "FLG-WN-6-300",
+      "partName": "فلنج گلودار جوشی ۶ اینچ کلاس ۳۰۰",
+      "tagNumber": "TAG-PIP-6102",
+      "description": "جنس ASTM A105، سطح آب‌بندی Raised Face مطابق ASME B16.5",
+      "quantity": 36,
+      "unit": "عدد",
+      "boxNumber": "PAL-04",
+      "packingListNumber": "PL-2026-099",
+      "location": "ردیف A · پالت 08",
+      "category": "تجهیزات پایپینگ",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    },
+    {
+      "id": "item-8",
+      "partCode": "RLY-ABB-SPAJ",
+      "partName": "رله حفاظتی جریان زیاد و اتصال زمین",
+      "tagNumber": "TAG-ELC-9015",
+      "description": "تغذیه کمکی 110-240V AC/DC، با پورت ارتباطی Modbus RS485",
+      "quantity": 9,
+      "unit": "دستگاه",
+      "boxNumber": "BOX-303",
+      "packingListNumber": "PL-2026-102",
+      "location": "قفسه تابلو برق · E2",
+      "category": "اتوماسیون و کنترل",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "projectCode": "PRJ-PG-14",
+      "projectName": "پروژه توسعه تاسیسات فاز ۱۴ عسلویه",
+      "clientName": "مجتمع پتروپالایش خلیج فارس",
+      "recipientName": "مهندس امیرحسین محمدی",
+      "recipientRole": "سرپرست انبار سایت و کنترل پروژه",
+      "recipientPhone": "09123456789",
+      "recipientNationalId": "0074521893",
+      "deliveryAddress": "بوشهر، عسلویه، سایت ۲ پارس جنوبی، انبار کارگاهی پیمانکار",
+      "notes": "تحویل فقط با هماهنگی سرپرست سایت انجام شود."
+    },
+    {
+      "id": "proj-2",
+      "projectCode": "PRJ-PP-208",
+      "projectName": "نیروگاه سیکل ترکیبی شرق اصفهان",
+      "clientName": "شرکت توسعه نیروگاه‌های حرارتی",
+      "recipientName": "حسین طاهری",
+      "recipientRole": "مسئول تحویل کالا و لجستیک",
+      "recipientPhone": "09132094451",
+      "recipientNationalId": "1289403211",
+      "deliveryAddress": "اصفهان، جاده نائین، کیلومتر ۲۵، سایت نیروگاه سیکل ترکیبی",
+      "notes": "ارائه پکینگ لیست در گیت ورودی الزامی است."
+    },
+    {
+      "id": "proj-3",
+      "projectCode": "PRJ-WL-312",
+      "projectName": "خط انتقال و ایستگاه پمپاژ آب خوزستان",
+      "clientName": "سازمان آب و برق منطقه‌ای",
+      "recipientName": "مهندس سارا نادری",
+      "recipientRole": "مدیر تدارکات پروژه",
+      "recipientPhone": "09163018874",
+      "recipientNationalId": "1754829014",
+      "deliveryAddress": "اهواز، شهرک صنعتی شماره ۲، کارگاه مرکزی خط انتقال",
+      "notes": ""
+    }
+  ],
+  "transports": [
+    {
+      "id": "tr-1",
+      "driverName": "علی‌رضا صادقی",
+      "driverPhone": "09125589012",
+      "driverNationalId": "0491284512",
+      "vehicleType": "کامیونت ایسوزو ۶ تن مسقف",
+      "plateNumber": "ایران ۱۱ - ۴۵۲ ع ۸۸",
+      "transportCompany": "باربری سریع ترابر تهران",
+      "waybillNumber": "WB-1405-7741",
+      "documents": []
+    },
+    {
+      "id": "tr-2",
+      "driverName": "محمود جعفری",
+      "driverPhone": "09173201145",
+      "driverNationalId": "2291845091",
+      "vehicleType": "تریلی کفی ۱۸ چرخ اسکانیا",
+      "plateNumber": "ایران ۴۳ - ۷۱۸ ص ۲۴",
+      "transportCompany": "حمل و نقل سنگین جنوب",
+      "waybillNumber": "WB-1405-7812",
+      "documents": []
+    },
+    {
+      "id": "tr-3",
+      "driverName": "بهرام قاسمی",
+      "driverPhone": "09127803329",
+      "driverNationalId": "0061294817",
+      "vehicleType": "وانت نیسان کمپرسی",
+      "plateNumber": "ایران ۶۸ - ۲۱۹ ب ۵۵",
+      "transportCompany": "حمل مستقیم شرکتی",
+      "waybillNumber": "WB-1405-7904",
+      "documents": []
+    }
+  ],
+  "receipts": [
+    {
+      "id": "rec-seed-1",
+      "receiptNumber": "WR-1405-0001",
+      "issueDate": "1405/09/08",
+      "company": {
+        "name": "شرکت مهندسی و لجستیک پارس‌تجهیز",
+        "economicCode": "411398274512",
+        "nationalId": "10103482910",
+        "phone": "021-88451290",
+        "address": "تهران، کیلومتر ۱۴ جاده مخصوص کرج، انبار مرکزی پارس‌تجهیز، سوله B3",
+        "warehouseName": "انبار مرکزی تجهیزات صنعتی و برقی",
+        "storekeeperName": "مهندس رضا کریمی",
+        "logoUrl": "/src/assets/images/company_logo_seal_1796227657670.jpg"
+      },
+      "projectId": "proj-1",
+      "projectCode": "PRJ-PG-14",
+      "projectName": "پروژه توسعه تاسیسات فاز ۱۴ عسلویه",
+      "clientName": "مجتمع پتروپالایش خلیج فارس",
+      "recipientName": "مهندس امیرحسین محمدی",
+      "recipientRole": "سرپرست انبار سایت و کنترل پروژه",
+      "recipientPhone": "09123456789",
+      "recipientNationalId": "0074521893",
+      "deliveryAddress": "بوشهر، عسلویه، سایت ۲ پارس جنوبی، انبار کارگاهی پیمانکار",
+      "transportId": "tr-2",
+      "driverName": "محمود جعفری",
+      "driverPhone": "09173201145",
+      "driverNationalId": "2291845091",
+      "vehicleType": "تریلی کفی ۱۸ چرخ اسکانیا",
+      "plateNumber": "ایران ۴۳ - ۷۱۸ ص ۲۴",
+      "transportCompany": "حمل و نقل سنگین جنوب",
+      "waybillNumber": "WB-1405-7812",
+      "driverDocuments": [],
+      "columns": [
+        {
+          "id": "col-row",
+          "key": "rowNumber",
+          "label": "ردیف",
+          "visible": true,
+          "isSystem": true,
+          "align": "center"
+        },
+        {
+          "id": "col-part-code",
+          "key": "partCode",
+          "label": "پارت کد",
+          "visible": true,
+          "isSystem": true,
+          "align": "left"
+        },
+        {
+          "id": "col-part-name",
+          "key": "partName",
+          "label": "پارت نیم",
+          "visible": true,
+          "isSystem": true,
+          "align": "right"
+        },
+        {
+          "id": "col-tag",
+          "key": "tagNumber",
+          "label": "تگ نامبر",
+          "visible": false,
+          "isSystem": false,
+          "align": "left"
+        },
+        {
+          "id": "col-desc",
+          "key": "description",
+          "label": "توضیحات",
+          "visible": true,
+          "isSystem": false,
+          "align": "right"
+        },
+        {
+          "id": "col-qty",
+          "key": "quantity",
+          "label": "تعداد",
+          "visible": true,
+          "isSystem": false,
+          "align": "center"
+        },
+        {
+          "id": "col-unit",
+          "key": "unit",
+          "label": "واحد",
+          "visible": false,
+          "isSystem": false,
+          "align": "center"
+        },
+        {
+          "id": "col-box",
+          "key": "boxNumber",
+          "label": "شماره جعبه",
+          "visible": true,
+          "isSystem": false,
+          "align": "center"
+        },
+        {
+          "id": "col-packing",
+          "key": "packingListNumber",
+          "label": "شماره پکینگ لیست",
+          "visible": true,
+          "isSystem": false,
+          "align": "center"
+        }
+      ],
+      "rows": [
+        {
+          "id": "r1",
+          "itemId": "item-1",
+          "rowNumber": "1",
+          "partCode": "GV-DN100-PN40",
+          "partName": "شیر کشویی فلنج‌دار ۴ اینچ کلاس ۳۰۰",
+          "tagNumber": "TAG-VAL-1042",
+          "description": "بدنه فولادی A216 WCB با تریم استنلس استیل 316",
+          "quantity": "4",
+          "unit": "دستگاه",
+          "boxNumber": "BOX-101",
+          "packingListNumber": "PL-2026-088"
+        },
+        {
+          "id": "r2",
+          "itemId": "item-3",
+          "rowNumber": "2",
+          "partCode": "PT-ROS-3051",
+          "partName": "ترانسمیتر فشار هوشمند رزمونت 3051S",
+          "tagNumber": "TAG-INS-4410",
+          "description": "رنج 0 تا 40 بار، خروجی 4-20mA HART",
+          "quantity": "6",
+          "unit": "عدد",
+          "boxNumber": "BOX-207",
+          "packingListNumber": "PL-2026-091"
+        }
+      ],
+      "notes": "اقلام پس از کنترل سلامت فیزیکی و تطابق با پکینگ لیست تحویل راننده گردید.",
+      "signedAttachment": null,
+      "status": "pending_signature",
+      "stockDeducted": false,
+      "createdAt": "2026-12-02T16:34:03.803Z",
+      "updatedAt": "2026-12-02T16:34:03.803Z"
+    }
+  ]
+}
